@@ -1,0 +1,37 @@
+project:
+  seed: 42
+  num_tickets: 800
+
+paths:
+  raw_tickets: "data/raw/tickets.xlsx"
+  raw_changes_assets: "data/raw/changes_and_assets.xlsx"
+  sqlite_db: "data/processed/tickets.db"
+  vectorstore_dir: "data/processed/vectorstore"
+  answer_key: "data/eval/answer_key.csv"
+  rag_eval_set: "data/eval/rag_eval_set.json"
+  agent_logs_dir: "docs/sample_agent_logs"
+
+llm:
+  provider: "groq"               # Swappable: groq | openai | ollama
+  model: "llama-3.3-70b-versatile"
+  temperature: 0.0
+  max_retries: 3
+  request_delay_sec: 1.5         # Helps avoid Groq free-tier rate limits
+
+embeddings:
+  provider: "huggingface"        # Local open-weight embeddings
+  model: "BAAI/bge-small-en-v1.5"
+  device: "cpu"                  # Use "mps" on Apple Silicon if preferred
+
+vectorstore:
+  provider: "chroma"             # Swappable: chroma | faiss
+  collection_name: "service_tickets"
+
+retrieval:
+  strategy: "hybrid"             # dense | hybrid | hybrid_rerank
+  top_k: 5
+  reranker_model: "cross-encoder/ms-marco-MiniLM-L-6-v2"
+
+agent:
+  max_steps: 8
+  confidence_threshold: "medium" # Escalate if evidence is insufficient

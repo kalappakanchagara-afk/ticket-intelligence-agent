@@ -1,0 +1,25 @@
+# Core & Config
+pydantic>=2.7.0
+pyyaml>=6.0.1
+python-dotenv>=1.0.1
+typer>=0.12.0
+rich>=13.7.0
+
+# Data & Excel
+pandas>=2.2.0
+openpyxl>=3.1.2
+
+# LLM & Agent Framework
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-community>=0.3.0
+langchain-groq>=0.2.0
+langgraph>=0.2.0
+
+# Local Embeddings, Vector Store & Hybrid Retrieval
+langchain-huggingface>=0.1.0
+sentence-transformers>=3.0.0
+langchain-chroma>=0.1.4
+chromadb>=0.5.0
+faiss-cpu>=1.8.0
+rank-bm25>=0.2.2
