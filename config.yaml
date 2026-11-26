@@ -13,7 +13,7 @@ paths:
 
 llm:
   provider: "groq"               # Swappable: groq | openai | ollama
-  model: "llama-3.3-70b-versatile"
+  model: "openai/gpt-oss-120b"   # Open-weight 120B model hosted on Groq
   temperature: 0.0
   max_retries: 3
   request_delay_sec: 1.5         # Helps avoid Groq free-tier rate limits
