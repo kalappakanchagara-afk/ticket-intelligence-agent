@@ -5,3 +5,4 @@ __pycache__/
 data/processed/
 .DS_Store
 .vscode/
+logs/

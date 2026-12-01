@@ -1,0 +1,701 @@
+ticket_id,true_root_cause_id,can_be_diagnosed,root_cause_service,root_cause_label,linked_change_id
+INC-000001,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000002,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000003,RC-04,yes,user-db,Disk space / log volume full on user-db host causing write failures,NONE
+INC-000004,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000005,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000006,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000007,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000008,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000009,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000010,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000011,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000012,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000013,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000014,RC-07,yes,analytics-pipeline,Scheduled analytics-pipeline nightly ETL job failing at 02:00 UTC,NONE
+INC-000015,RC-07,yes,analytics-pipeline,Scheduled analytics-pipeline nightly ETL job failing at 02:00 UTC,NONE
+INC-000016,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000017,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000018,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000019,RC-04,yes,user-db,Disk space / log volume full on user-db host causing write failures,NONE
+INC-000020,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000021,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000022,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000023,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000024,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000025,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000026,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000027,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000028,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000029,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000030,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000031,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000032,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000033,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000034,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000035,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000036,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000037,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000038,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000039,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000040,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000041,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000042,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000043,RC-09,no,unknown,"ESCALATE: Intermittent latency with no correlated change, pattern, or root cause",NONE
+INC-000044,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000045,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000046,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000047,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000048,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000049,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000050,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000051,RC-01,yes,cart-service,Bad deployment v2.14.0 on cart-service introduced pricing regression,CHG-0001
+INC-000052,RC-01,yes,cart-service,Bad deployment v2.14.0 on cart-service introduced pricing regression,CHG-0001
+INC-000053,RC-01,yes,cart-service,Bad deployment v2.14.0 on cart-service introduced pricing regression,CHG-0001
+INC-000054,RC-01,yes,cart-service,Bad deployment v2.14.0 on cart-service introduced pricing regression,CHG-0001
+INC-000055,RC-01,yes,cart-service,Bad deployment v2.14.0 on cart-service introduced pricing regression,CHG-0001
+INC-000056,RC-01,yes,cart-service,Bad deployment v2.14.0 on cart-service introduced pricing regression,CHG-0001
+INC-000057,RC-01,yes,cart-service,Bad deployment v2.14.0 on cart-service introduced pricing regression,CHG-0001
+INC-000058,RC-10,no,unknown,ESCALATE: Insufficient detail in ticket description and empty resolution notes,NONE
+INC-000059,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000060,RC-01,yes,cart-service,Bad deployment v2.14.0 on cart-service introduced pricing regression,CHG-0001
+INC-000061,RC-01,yes,cart-service,Bad deployment v2.14.0 on cart-service introduced pricing regression,CHG-0001
+INC-000062,RC-01,yes,cart-service,Bad deployment v2.14.0 on cart-service introduced pricing regression,CHG-0001
+INC-000063,RC-01,yes,cart-service,Bad deployment v2.14.0 on cart-service introduced pricing regression,CHG-0001
+INC-000064,RC-01,yes,cart-service,Bad deployment v2.14.0 on cart-service introduced pricing regression,CHG-0001
+INC-000065,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000066,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000067,RC-01,yes,cart-service,Bad deployment v2.14.0 on cart-service introduced pricing regression,CHG-0001
+INC-000068,RC-01,yes,cart-service,Bad deployment v2.14.0 on cart-service introduced pricing regression,CHG-0001
+INC-000069,RC-01,yes,cart-service,Bad deployment v2.14.0 on cart-service introduced pricing regression,CHG-0001
+INC-000070,RC-01,yes,cart-service,Bad deployment v2.14.0 on cart-service introduced pricing regression,CHG-0001
+INC-000071,RC-01,yes,cart-service,Bad deployment v2.14.0 on cart-service introduced pricing regression,CHG-0001
+INC-000072,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000073,RC-01,yes,cart-service,Bad deployment v2.14.0 on cart-service introduced pricing regression,CHG-0001
+INC-000074,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000075,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000076,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000077,RC-01,yes,cart-service,Bad deployment v2.14.0 on cart-service introduced pricing regression,CHG-0001
+INC-000078,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000079,RC-01,yes,cart-service,Bad deployment v2.14.0 on cart-service introduced pricing regression,CHG-0001
+INC-000080,RC-01,yes,cart-service,Bad deployment v2.14.0 on cart-service introduced pricing regression,CHG-0001
+INC-000081,RC-01,yes,cart-service,Bad deployment v2.14.0 on cart-service introduced pricing regression,CHG-0001
+INC-000082,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000083,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000084,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000085,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000086,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000087,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000088,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000089,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000090,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000091,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000092,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000093,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000094,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000095,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000096,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000097,RC-03,yes,orders-db,orders-db connection pool exhaustion during peak traffic hours,NONE
+INC-000098,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000099,RC-09,no,unknown,"ESCALATE: Intermittent latency with no correlated change, pattern, or root cause",NONE
+INC-000100,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000101,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000102,RC-10,no,unknown,ESCALATE: Insufficient detail in ticket description and empty resolution notes,NONE
+INC-000103,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000104,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000105,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000106,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000107,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000108,RC-10,no,unknown,ESCALATE: Insufficient detail in ticket description and empty resolution notes,NONE
+INC-000109,RC-07,yes,analytics-pipeline,Scheduled analytics-pipeline nightly ETL job failing at 02:00 UTC,NONE
+INC-000110,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000111,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000112,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000113,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000114,RC-09,no,unknown,"ESCALATE: Intermittent latency with no correlated change, pattern, or root cause",NONE
+INC-000115,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000116,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000117,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000118,RC-09,no,unknown,"ESCALATE: Intermittent latency with no correlated change, pattern, or root cause",NONE
+INC-000119,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000120,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000121,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000122,RC-10,no,unknown,ESCALATE: Insufficient detail in ticket description and empty resolution notes,NONE
+INC-000123,RC-09,no,unknown,"ESCALATE: Intermittent latency with no correlated change, pattern, or root cause",NONE
+INC-000124,RC-03,yes,orders-db,orders-db connection pool exhaustion during peak traffic hours,NONE
+INC-000125,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000126,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000127,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000128,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000129,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000130,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000131,RC-09,no,unknown,"ESCALATE: Intermittent latency with no correlated change, pattern, or root cause",NONE
+INC-000132,RC-07,yes,analytics-pipeline,Scheduled analytics-pipeline nightly ETL job failing at 02:00 UTC,NONE
+INC-000133,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000134,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000135,RC-07,yes,analytics-pipeline,Scheduled analytics-pipeline nightly ETL job failing at 02:00 UTC,NONE
+INC-000136,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000137,RC-03,yes,orders-db,orders-db connection pool exhaustion during peak traffic hours,NONE
+INC-000138,RC-10,no,unknown,ESCALATE: Insufficient detail in ticket description and empty resolution notes,NONE
+INC-000139,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000140,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000141,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000142,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000143,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000144,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000145,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000146,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000147,DECOY-01,no,none,DECOY: Benign/client issue unrelated to recent change,NONE
+INC-000148,RC-02,yes,payments-api,Expired TLS certificate on payments-api due to missed/late renewal,CHG-0002
+INC-000149,DECOY-01,no,none,DECOY: Benign/client issue unrelated to recent change,NONE
+INC-000150,RC-02,yes,payments-api,Expired TLS certificate on payments-api due to missed/late renewal,CHG-0002
+INC-000151,DECOY-01,no,none,DECOY: Benign/client issue unrelated to recent change,NONE
+INC-000152,DECOY-01,no,none,DECOY: Benign/client issue unrelated to recent change,NONE
+INC-000153,RC-02,yes,payments-api,Expired TLS certificate on payments-api due to missed/late renewal,CHG-0002
+INC-000154,DECOY-01,no,none,DECOY: Benign/client issue unrelated to recent change,NONE
+INC-000155,DECOY-01,no,none,DECOY: Benign/client issue unrelated to recent change,NONE
+INC-000156,DECOY-01,no,none,DECOY: Benign/client issue unrelated to recent change,NONE
+INC-000157,DECOY-01,no,none,DECOY: Benign/client issue unrelated to recent change,NONE
+INC-000158,DECOY-01,no,none,DECOY: Benign/client issue unrelated to recent change,NONE
+INC-000159,RC-02,yes,payments-api,Expired TLS certificate on payments-api due to missed/late renewal,CHG-0002
+INC-000160,RC-02,yes,payments-api,Expired TLS certificate on payments-api due to missed/late renewal,CHG-0002
+INC-000161,RC-02,yes,payments-api,Expired TLS certificate on payments-api due to missed/late renewal,CHG-0002
+INC-000162,RC-02,yes,payments-api,Expired TLS certificate on payments-api due to missed/late renewal,CHG-0002
+INC-000163,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000164,DECOY-01,no,none,DECOY: Benign/client issue unrelated to recent change,NONE
+INC-000165,DECOY-01,no,none,DECOY: Benign/client issue unrelated to recent change,NONE
+INC-000166,DECOY-01,no,none,DECOY: Benign/client issue unrelated to recent change,NONE
+INC-000167,DECOY-01,no,none,DECOY: Benign/client issue unrelated to recent change,NONE
+INC-000168,RC-02,yes,payments-api,Expired TLS certificate on payments-api due to missed/late renewal,CHG-0002
+INC-000169,DECOY-01,no,none,DECOY: Benign/client issue unrelated to recent change,NONE
+INC-000170,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000171,RC-02,yes,payments-api,Expired TLS certificate on payments-api due to missed/late renewal,CHG-0002
+INC-000172,RC-02,yes,payments-api,Expired TLS certificate on payments-api due to missed/late renewal,CHG-0002
+INC-000173,RC-03,yes,orders-db,orders-db connection pool exhaustion during peak traffic hours,NONE
+INC-000174,DECOY-01,no,none,DECOY: Benign/client issue unrelated to recent change,NONE
+INC-000175,RC-02,yes,payments-api,Expired TLS certificate on payments-api due to missed/late renewal,CHG-0002
+INC-000176,DECOY-01,no,none,DECOY: Benign/client issue unrelated to recent change,NONE
+INC-000177,DECOY-01,no,none,DECOY: Benign/client issue unrelated to recent change,NONE
+INC-000178,DECOY-01,no,none,DECOY: Benign/client issue unrelated to recent change,NONE
+INC-000179,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000180,RC-02,yes,payments-api,Expired TLS certificate on payments-api due to missed/late renewal,CHG-0002
+INC-000181,DECOY-01,no,none,DECOY: Benign/client issue unrelated to recent change,NONE
+INC-000182,RC-09,no,unknown,"ESCALATE: Intermittent latency with no correlated change, pattern, or root cause",NONE
+INC-000183,DECOY-01,no,none,DECOY: Benign/client issue unrelated to recent change,NONE
+INC-000184,RC-03,yes,orders-db,orders-db connection pool exhaustion during peak traffic hours,NONE
+INC-000185,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000186,RC-02,yes,payments-api,Expired TLS certificate on payments-api due to missed/late renewal,CHG-0002
+INC-000187,DECOY-01,no,none,DECOY: Benign/client issue unrelated to recent change,NONE
+INC-000188,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000189,DECOY-01,no,none,DECOY: Benign/client issue unrelated to recent change,NONE
+INC-000190,DECOY-01,no,none,DECOY: Benign/client issue unrelated to recent change,NONE
+INC-000191,RC-02,yes,payments-api,Expired TLS certificate on payments-api due to missed/late renewal,CHG-0002
+INC-000192,DECOY-01,no,none,DECOY: Benign/client issue unrelated to recent change,NONE
+INC-000193,RC-02,yes,payments-api,Expired TLS certificate on payments-api due to missed/late renewal,CHG-0002
+INC-000194,DECOY-01,no,none,DECOY: Benign/client issue unrelated to recent change,NONE
+INC-000195,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000196,RC-02,yes,payments-api,Expired TLS certificate on payments-api due to missed/late renewal,CHG-0002
+INC-000197,RC-02,yes,payments-api,Expired TLS certificate on payments-api due to missed/late renewal,CHG-0002
+INC-000198,RC-02,yes,payments-api,Expired TLS certificate on payments-api due to missed/late renewal,CHG-0002
+INC-000199,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000200,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000201,RC-02,yes,payments-api,Expired TLS certificate on payments-api due to missed/late renewal,CHG-0002
+INC-000202,RC-02,yes,payments-api,Expired TLS certificate on payments-api due to missed/late renewal,CHG-0002
+INC-000203,RC-10,no,unknown,ESCALATE: Insufficient detail in ticket description and empty resolution notes,NONE
+INC-000204,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000205,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000206,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000207,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000208,RC-07,yes,analytics-pipeline,Scheduled analytics-pipeline nightly ETL job failing at 02:00 UTC,NONE
+INC-000209,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000210,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000211,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000212,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000213,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000214,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000215,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000216,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000217,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000218,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000219,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000220,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000221,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000222,RC-03,yes,orders-db,orders-db connection pool exhaustion during peak traffic hours,NONE
+INC-000223,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000224,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000225,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000226,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000227,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000228,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000229,RC-10,no,unknown,ESCALATE: Insufficient detail in ticket description and empty resolution notes,NONE
+INC-000230,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000231,RC-10,no,unknown,ESCALATE: Insufficient detail in ticket description and empty resolution notes,NONE
+INC-000232,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000233,RC-10,no,unknown,ESCALATE: Insufficient detail in ticket description and empty resolution notes,NONE
+INC-000234,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000235,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000236,RC-04,yes,user-db,Disk space / log volume full on user-db host causing write failures,NONE
+INC-000237,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000238,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000239,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000240,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000241,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000242,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000243,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000244,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000245,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000246,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000247,RC-04,yes,user-db,Disk space / log volume full on user-db host causing write failures,NONE
+INC-000248,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000249,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000250,RC-09,no,unknown,"ESCALATE: Intermittent latency with no correlated change, pattern, or root cause",NONE
+INC-000251,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000252,RC-05,yes,auth-service,Misconfigured RBAC permission config change on auth-service,CHG-0003
+INC-000253,RC-04,yes,user-db,Disk space / log volume full on user-db host causing write failures,NONE
+INC-000254,RC-05,yes,auth-service,Misconfigured RBAC permission config change on auth-service,CHG-0003
+INC-000255,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000256,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000257,RC-05,yes,auth-service,Misconfigured RBAC permission config change on auth-service,CHG-0003
+INC-000258,RC-05,yes,auth-service,Misconfigured RBAC permission config change on auth-service,CHG-0003
+INC-000259,RC-05,yes,auth-service,Misconfigured RBAC permission config change on auth-service,CHG-0003
+INC-000260,RC-05,yes,auth-service,Misconfigured RBAC permission config change on auth-service,CHG-0003
+INC-000261,RC-05,yes,auth-service,Misconfigured RBAC permission config change on auth-service,CHG-0003
+INC-000262,RC-05,yes,auth-service,Misconfigured RBAC permission config change on auth-service,CHG-0003
+INC-000263,RC-05,yes,auth-service,Misconfigured RBAC permission config change on auth-service,CHG-0003
+INC-000264,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000265,RC-03,yes,orders-db,orders-db connection pool exhaustion during peak traffic hours,NONE
+INC-000266,RC-05,yes,auth-service,Misconfigured RBAC permission config change on auth-service,CHG-0003
+INC-000267,RC-05,yes,auth-service,Misconfigured RBAC permission config change on auth-service,CHG-0003
+INC-000268,RC-10,no,unknown,ESCALATE: Insufficient detail in ticket description and empty resolution notes,NONE
+INC-000269,RC-05,yes,auth-service,Misconfigured RBAC permission config change on auth-service,CHG-0003
+INC-000270,RC-05,yes,auth-service,Misconfigured RBAC permission config change on auth-service,CHG-0003
+INC-000271,RC-05,yes,auth-service,Misconfigured RBAC permission config change on auth-service,CHG-0003
+INC-000272,RC-05,yes,auth-service,Misconfigured RBAC permission config change on auth-service,CHG-0003
+INC-000273,RC-04,yes,user-db,Disk space / log volume full on user-db host causing write failures,NONE
+INC-000274,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000275,RC-05,yes,auth-service,Misconfigured RBAC permission config change on auth-service,CHG-0003
+INC-000276,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000277,RC-05,yes,auth-service,Misconfigured RBAC permission config change on auth-service,CHG-0003
+INC-000278,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000279,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000280,RC-05,yes,auth-service,Misconfigured RBAC permission config change on auth-service,CHG-0003
+INC-000281,RC-05,yes,auth-service,Misconfigured RBAC permission config change on auth-service,CHG-0003
+INC-000282,RC-05,yes,auth-service,Misconfigured RBAC permission config change on auth-service,CHG-0003
+INC-000283,RC-03,yes,orders-db,orders-db connection pool exhaustion during peak traffic hours,NONE
+INC-000284,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000285,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000286,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000287,RC-03,yes,orders-db,orders-db connection pool exhaustion during peak traffic hours,NONE
+INC-000288,RC-03,yes,orders-db,orders-db connection pool exhaustion during peak traffic hours,NONE
+INC-000289,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000290,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000291,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000292,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000293,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000294,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000295,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000296,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000297,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000298,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000299,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000300,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000301,RC-10,no,unknown,ESCALATE: Insufficient detail in ticket description and empty resolution notes,NONE
+INC-000302,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000303,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000304,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000305,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000306,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000307,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000308,RC-07,yes,analytics-pipeline,Scheduled analytics-pipeline nightly ETL job failing at 02:00 UTC,NONE
+INC-000309,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000310,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000311,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000312,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000313,RC-03,yes,orders-db,orders-db connection pool exhaustion during peak traffic hours,NONE
+INC-000314,RC-03,yes,orders-db,orders-db connection pool exhaustion during peak traffic hours,NONE
+INC-000315,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000316,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000317,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000318,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000319,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000320,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000321,RC-09,no,unknown,"ESCALATE: Intermittent latency with no correlated change, pattern, or root cause",NONE
+INC-000322,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000323,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000324,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000325,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000326,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000327,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000328,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000329,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000330,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000331,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000332,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000333,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000334,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000335,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000336,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000337,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000338,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000339,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000340,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000341,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000342,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000343,RC-09,no,unknown,"ESCALATE: Intermittent latency with no correlated change, pattern, or root cause",NONE
+INC-000344,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000345,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000346,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000347,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000348,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000349,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000350,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000351,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000352,RC-06,yes,orders-db,Upstream orders-db failure cascaded to dependent downstream services,CHG-0004
+INC-000353,RC-06,yes,orders-db,Upstream orders-db failure cascaded to dependent downstream services,CHG-0004
+INC-000354,RC-06,yes,orders-db,Upstream orders-db failure cascaded to dependent downstream services,CHG-0004
+INC-000355,RC-04,yes,user-db,Disk space / log volume full on user-db host causing write failures,NONE
+INC-000356,RC-06,yes,orders-db,Upstream orders-db failure cascaded to dependent downstream services,CHG-0004
+INC-000357,RC-06,yes,orders-db,Upstream orders-db failure cascaded to dependent downstream services,CHG-0004
+INC-000358,RC-06,yes,orders-db,Upstream orders-db failure cascaded to dependent downstream services,CHG-0004
+INC-000359,RC-06,yes,orders-db,Upstream orders-db failure cascaded to dependent downstream services,CHG-0004
+INC-000360,RC-06,yes,orders-db,Upstream orders-db failure cascaded to dependent downstream services,CHG-0004
+INC-000361,RC-06,yes,orders-db,Upstream orders-db failure cascaded to dependent downstream services,CHG-0004
+INC-000362,RC-06,yes,orders-db,Upstream orders-db failure cascaded to dependent downstream services,CHG-0004
+INC-000363,RC-06,yes,orders-db,Upstream orders-db failure cascaded to dependent downstream services,CHG-0004
+INC-000364,RC-06,yes,orders-db,Upstream orders-db failure cascaded to dependent downstream services,CHG-0004
+INC-000365,RC-06,yes,orders-db,Upstream orders-db failure cascaded to dependent downstream services,CHG-0004
+INC-000366,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000367,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000368,RC-06,yes,orders-db,Upstream orders-db failure cascaded to dependent downstream services,CHG-0004
+INC-000369,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000370,RC-06,yes,orders-db,Upstream orders-db failure cascaded to dependent downstream services,CHG-0004
+INC-000371,RC-06,yes,orders-db,Upstream orders-db failure cascaded to dependent downstream services,CHG-0004
+INC-000372,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000373,RC-06,yes,orders-db,Upstream orders-db failure cascaded to dependent downstream services,CHG-0004
+INC-000374,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000375,RC-06,yes,orders-db,Upstream orders-db failure cascaded to dependent downstream services,CHG-0004
+INC-000376,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000377,RC-06,yes,orders-db,Upstream orders-db failure cascaded to dependent downstream services,CHG-0004
+INC-000378,RC-06,yes,orders-db,Upstream orders-db failure cascaded to dependent downstream services,CHG-0004
+INC-000379,RC-06,yes,orders-db,Upstream orders-db failure cascaded to dependent downstream services,CHG-0004
+INC-000380,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000381,RC-06,yes,orders-db,Upstream orders-db failure cascaded to dependent downstream services,CHG-0004
+INC-000382,RC-06,yes,orders-db,Upstream orders-db failure cascaded to dependent downstream services,CHG-0004
+INC-000383,RC-06,yes,orders-db,Upstream orders-db failure cascaded to dependent downstream services,CHG-0004
+INC-000384,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000385,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000386,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000387,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000388,RC-07,yes,analytics-pipeline,Scheduled analytics-pipeline nightly ETL job failing at 02:00 UTC,NONE
+INC-000389,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000390,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000391,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000392,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000393,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000394,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000395,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000396,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000397,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000398,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000399,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000400,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000401,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000402,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000403,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000404,RC-10,no,unknown,ESCALATE: Insufficient detail in ticket description and empty resolution notes,NONE
+INC-000405,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000406,RC-03,yes,orders-db,orders-db connection pool exhaustion during peak traffic hours,NONE
+INC-000407,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000408,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000409,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000410,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000411,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000412,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000413,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000414,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000415,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000416,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000417,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000418,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000419,RC-09,no,unknown,"ESCALATE: Intermittent latency with no correlated change, pattern, or root cause",NONE
+INC-000420,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000421,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000422,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000423,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000424,RC-03,yes,orders-db,orders-db connection pool exhaustion during peak traffic hours,NONE
+INC-000425,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000426,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000427,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000428,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000429,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000430,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000431,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000432,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000433,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000434,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000435,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000436,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000437,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000438,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000439,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000440,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000441,RC-03,yes,orders-db,orders-db connection pool exhaustion during peak traffic hours,NONE
+INC-000442,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000443,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000444,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000445,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000446,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000447,RC-03,yes,orders-db,orders-db connection pool exhaustion during peak traffic hours,NONE
+INC-000448,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000449,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000450,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000451,DECOY-02,no,none,DECOY: Benign/client issue unrelated to recent change,NONE
+INC-000452,DECOY-02,no,none,DECOY: Benign/client issue unrelated to recent change,NONE
+INC-000453,DECOY-02,no,none,DECOY: Benign/client issue unrelated to recent change,NONE
+INC-000454,DECOY-02,no,none,DECOY: Benign/client issue unrelated to recent change,NONE
+INC-000455,DECOY-02,no,none,DECOY: Benign/client issue unrelated to recent change,NONE
+INC-000456,DECOY-02,no,none,DECOY: Benign/client issue unrelated to recent change,NONE
+INC-000457,DECOY-02,no,none,DECOY: Benign/client issue unrelated to recent change,NONE
+INC-000458,DECOY-02,no,none,DECOY: Benign/client issue unrelated to recent change,NONE
+INC-000459,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000460,DECOY-02,no,none,DECOY: Benign/client issue unrelated to recent change,NONE
+INC-000461,DECOY-02,no,none,DECOY: Benign/client issue unrelated to recent change,NONE
+INC-000462,DECOY-02,no,none,DECOY: Benign/client issue unrelated to recent change,NONE
+INC-000463,DECOY-02,no,none,DECOY: Benign/client issue unrelated to recent change,NONE
+INC-000464,DECOY-02,no,none,DECOY: Benign/client issue unrelated to recent change,NONE
+INC-000465,DECOY-02,no,none,DECOY: Benign/client issue unrelated to recent change,NONE
+INC-000466,RC-07,yes,analytics-pipeline,Scheduled analytics-pipeline nightly ETL job failing at 02:00 UTC,NONE
+INC-000467,DECOY-02,no,none,DECOY: Benign/client issue unrelated to recent change,NONE
+INC-000468,DECOY-02,no,none,DECOY: Benign/client issue unrelated to recent change,NONE
+INC-000469,DECOY-02,no,none,DECOY: Benign/client issue unrelated to recent change,NONE
+INC-000470,DECOY-02,no,none,DECOY: Benign/client issue unrelated to recent change,NONE
+INC-000471,DECOY-02,no,none,DECOY: Benign/client issue unrelated to recent change,NONE
+INC-000472,RC-08,yes,api-gateway,DNS / routing misconfiguration after migration affecting eu-west-1 team,CHG-0005
+INC-000473,DECOY-02,no,none,DECOY: Benign/client issue unrelated to recent change,NONE
+INC-000474,DECOY-02,no,none,DECOY: Benign/client issue unrelated to recent change,NONE
+INC-000475,RC-08,yes,api-gateway,DNS / routing misconfiguration after migration affecting eu-west-1 team,CHG-0005
+INC-000476,DECOY-02,no,none,DECOY: Benign/client issue unrelated to recent change,NONE
+INC-000477,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000478,DECOY-02,no,none,DECOY: Benign/client issue unrelated to recent change,NONE
+INC-000479,RC-08,yes,api-gateway,DNS / routing misconfiguration after migration affecting eu-west-1 team,CHG-0005
+INC-000480,DECOY-02,no,none,DECOY: Benign/client issue unrelated to recent change,NONE
+INC-000481,RC-08,yes,api-gateway,DNS / routing misconfiguration after migration affecting eu-west-1 team,CHG-0005
+INC-000482,DECOY-02,no,none,DECOY: Benign/client issue unrelated to recent change,NONE
+INC-000483,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000484,RC-08,yes,api-gateway,DNS / routing misconfiguration after migration affecting eu-west-1 team,CHG-0005
+INC-000485,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000486,RC-08,yes,api-gateway,DNS / routing misconfiguration after migration affecting eu-west-1 team,CHG-0005
+INC-000487,RC-08,yes,api-gateway,DNS / routing misconfiguration after migration affecting eu-west-1 team,CHG-0005
+INC-000488,RC-08,yes,api-gateway,DNS / routing misconfiguration after migration affecting eu-west-1 team,CHG-0005
+INC-000489,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000490,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000491,RC-03,yes,orders-db,orders-db connection pool exhaustion during peak traffic hours,NONE
+INC-000492,RC-08,yes,api-gateway,DNS / routing misconfiguration after migration affecting eu-west-1 team,CHG-0005
+INC-000493,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000494,RC-08,yes,api-gateway,DNS / routing misconfiguration after migration affecting eu-west-1 team,CHG-0005
+INC-000495,RC-08,yes,api-gateway,DNS / routing misconfiguration after migration affecting eu-west-1 team,CHG-0005
+INC-000496,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000497,RC-08,yes,api-gateway,DNS / routing misconfiguration after migration affecting eu-west-1 team,CHG-0005
+INC-000498,RC-08,yes,api-gateway,DNS / routing misconfiguration after migration affecting eu-west-1 team,CHG-0005
+INC-000499,RC-08,yes,api-gateway,DNS / routing misconfiguration after migration affecting eu-west-1 team,CHG-0005
+INC-000500,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000501,RC-08,yes,api-gateway,DNS / routing misconfiguration after migration affecting eu-west-1 team,CHG-0005
+INC-000502,RC-08,yes,api-gateway,DNS / routing misconfiguration after migration affecting eu-west-1 team,CHG-0005
+INC-000503,RC-08,yes,api-gateway,DNS / routing misconfiguration after migration affecting eu-west-1 team,CHG-0005
+INC-000504,RC-08,yes,api-gateway,DNS / routing misconfiguration after migration affecting eu-west-1 team,CHG-0005
+INC-000505,RC-08,yes,api-gateway,DNS / routing misconfiguration after migration affecting eu-west-1 team,CHG-0005
+INC-000506,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000507,RC-08,yes,api-gateway,DNS / routing misconfiguration after migration affecting eu-west-1 team,CHG-0005
+INC-000508,RC-03,yes,orders-db,orders-db connection pool exhaustion during peak traffic hours,NONE
+INC-000509,RC-10,no,unknown,ESCALATE: Insufficient detail in ticket description and empty resolution notes,NONE
+INC-000510,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000511,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000512,RC-04,yes,user-db,Disk space / log volume full on user-db host causing write failures,NONE
+INC-000513,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000514,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000515,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000516,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000517,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000518,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000519,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000520,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000521,RC-04,yes,user-db,Disk space / log volume full on user-db host causing write failures,NONE
+INC-000522,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000523,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000524,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000525,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000526,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000527,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000528,RC-03,yes,orders-db,orders-db connection pool exhaustion during peak traffic hours,NONE
+INC-000529,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000530,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000531,RC-07,yes,analytics-pipeline,Scheduled analytics-pipeline nightly ETL job failing at 02:00 UTC,NONE
+INC-000532,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000533,RC-10,no,unknown,ESCALATE: Insufficient detail in ticket description and empty resolution notes,NONE
+INC-000534,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000535,RC-04,yes,user-db,Disk space / log volume full on user-db host causing write failures,NONE
+INC-000536,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000537,RC-07,yes,analytics-pipeline,Scheduled analytics-pipeline nightly ETL job failing at 02:00 UTC,NONE
+INC-000538,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000539,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000540,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000541,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000542,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000543,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000544,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000545,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000546,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000547,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000548,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000549,RC-07,yes,analytics-pipeline,Scheduled analytics-pipeline nightly ETL job failing at 02:00 UTC,NONE
+INC-000550,RC-07,yes,analytics-pipeline,Scheduled analytics-pipeline nightly ETL job failing at 02:00 UTC,NONE
+INC-000551,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000552,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000553,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000554,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000555,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000556,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000557,RC-04,yes,user-db,Disk space / log volume full on user-db host causing write failures,NONE
+INC-000558,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000559,RC-03,yes,orders-db,orders-db connection pool exhaustion during peak traffic hours,NONE
+INC-000560,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000561,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000562,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000563,RC-07,yes,analytics-pipeline,Scheduled analytics-pipeline nightly ETL job failing at 02:00 UTC,NONE
+INC-000564,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000565,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000566,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000567,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000568,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000569,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000570,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000571,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000572,RC-04,yes,user-db,Disk space / log volume full on user-db host causing write failures,NONE
+INC-000573,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000574,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000575,RC-03,yes,orders-db,orders-db connection pool exhaustion during peak traffic hours,NONE
+INC-000576,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000577,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000578,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000579,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000580,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000581,RC-04,yes,user-db,Disk space / log volume full on user-db host causing write failures,NONE
+INC-000582,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000583,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000584,RC-07,yes,analytics-pipeline,Scheduled analytics-pipeline nightly ETL job failing at 02:00 UTC,NONE
+INC-000585,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000586,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000587,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000588,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000589,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000590,RC-07,yes,analytics-pipeline,Scheduled analytics-pipeline nightly ETL job failing at 02:00 UTC,NONE
+INC-000591,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000592,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000593,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000594,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000595,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000596,RC-04,yes,user-db,Disk space / log volume full on user-db host causing write failures,NONE
+INC-000597,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000598,RC-09,no,unknown,"ESCALATE: Intermittent latency with no correlated change, pattern, or root cause",NONE
+INC-000599,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000600,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000601,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000602,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000603,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000604,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000605,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000606,RC-04,yes,user-db,Disk space / log volume full on user-db host causing write failures,NONE
+INC-000607,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000608,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000609,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000610,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000611,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000612,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000613,RC-07,yes,analytics-pipeline,Scheduled analytics-pipeline nightly ETL job failing at 02:00 UTC,NONE
+INC-000614,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000615,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000616,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000617,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000618,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000619,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000620,RC-03,yes,orders-db,orders-db connection pool exhaustion during peak traffic hours,NONE
+INC-000621,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000622,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000623,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000624,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000625,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000626,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000627,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000628,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000629,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000630,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000631,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000632,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000633,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000634,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000635,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000636,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000637,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000638,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000639,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000640,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000641,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000642,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000643,RC-09,no,unknown,"ESCALATE: Intermittent latency with no correlated change, pattern, or root cause",NONE
+INC-000644,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000645,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000646,RC-09,no,unknown,"ESCALATE: Intermittent latency with no correlated change, pattern, or root cause",NONE
+INC-000647,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000648,RC-07,yes,analytics-pipeline,Scheduled analytics-pipeline nightly ETL job failing at 02:00 UTC,NONE
+INC-000649,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000650,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000651,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000652,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000653,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000654,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000655,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000656,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000657,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000658,RC-09,no,unknown,"ESCALATE: Intermittent latency with no correlated change, pattern, or root cause",NONE
+INC-000659,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000660,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000661,RC-07,yes,analytics-pipeline,Scheduled analytics-pipeline nightly ETL job failing at 02:00 UTC,NONE
+INC-000662,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000663,RC-04,yes,user-db,Disk space / log volume full on user-db host causing write failures,NONE
+INC-000664,RC-04,yes,user-db,Disk space / log volume full on user-db host causing write failures,NONE
+INC-000665,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000666,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000667,RC-09,no,unknown,"ESCALATE: Intermittent latency with no correlated change, pattern, or root cause",NONE
+INC-000668,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000669,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000670,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000671,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000672,RC-04,yes,user-db,Disk space / log volume full on user-db host causing write failures,NONE
+INC-000673,RC-07,yes,analytics-pipeline,Scheduled analytics-pipeline nightly ETL job failing at 02:00 UTC,NONE
+INC-000674,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000675,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000676,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000677,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000678,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000679,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000680,RC-03,yes,orders-db,orders-db connection pool exhaustion during peak traffic hours,NONE
+INC-000681,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000682,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000683,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000684,RC-09,no,unknown,"ESCALATE: Intermittent latency with no correlated change, pattern, or root cause",NONE
+INC-000685,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000686,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000687,RC-03,yes,orders-db,orders-db connection pool exhaustion during peak traffic hours,NONE
+INC-000688,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000689,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000690,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000691,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000692,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000693,NOISE,no,none,NOISE: Routine non-incident request,NONE
+INC-000694,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000695,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000696,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000697,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000698,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE
+INC-000699,RC-09,no,unknown,"ESCALATE: Intermittent latency with no correlated change, pattern, or root cause",NONE
+INC-000700,NONE,no,none,ROUTINE: Standalone operational ticket outside RC scenarios,NONE

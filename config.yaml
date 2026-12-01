@@ -1,6 +1,6 @@
 project:
   seed: 42
-  num_tickets: 800
+  num_tickets: 700
 
 paths:
   raw_tickets: "data/raw/tickets.xlsx"
@@ -10,6 +10,27 @@ paths:
   answer_key: "data/eval/answer_key.csv"
   rag_eval_set: "data/eval/rag_eval_set.json"
   agent_logs_dir: "docs/sample_agent_logs"
+
+sheets:
+  tickets: "tickets"
+  service_catalog: "service_catalog"
+  change_log: "change_log"
+
+cleaning:
+  service_typo_map:
+    paymnts-api: "payments-api"
+    cart-servce: "cart-service"
+    auth-servce: "auth-service"
+    search-servce: "search-service"
+  stub_resolutions:
+    - "done"
+    - "fixed"
+    - "restarted"
+    - "ok"
+    - "resolved"
+    - "closed"
+    - "na"
+    - "n/a"
 
 llm:
   provider: "groq"               # Swappable: groq | openai | ollama
@@ -22,6 +43,12 @@ embeddings:
   provider: "huggingface"        # Local open-weight embeddings
   model: "BAAI/bge-small-en-v1.5"
   device: "cpu"                  # Use "mps" on Apple Silicon if preferred
+
+database:
+  url: "sqlite:///data/processed/tickets.db"   # Override via DATABASE_URL in production
+  echo: false                                  # Set true to log raw SQL statements during debugging
+  pool_size: 5                                 # Ignored for SQLite; active for Postgres/MySQL in prod
+  max_overflow: 10
 
 vectorstore:
   provider: "chroma"             # Swappable: chroma | faiss
