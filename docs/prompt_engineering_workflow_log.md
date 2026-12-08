@@ -29,7 +29,7 @@ Rather than relying on a single monolithic system prompt, the codebase and techn
 ### Phase 2: Config-Driven Database Schema & Engine Setup
 * **Modules:** `config.yaml`, `.env.example`, `src/core/config.py`, `src/ingestion/schema.py`
 * **Design-First Sequencing Prompts:**
-  > *"When can we do DB design and architecture of the RAG and agent? Because during the presentation they will ask me about architecture and design and why I chose it."*
+  > *"When can we do DB design and architecture of the RAG and agent?"*
   >
   > *"What do we need to do first—database design or ingestion pipeline?"*
 * **Dialect-Neutral DDL & Production Portability Prompt:**

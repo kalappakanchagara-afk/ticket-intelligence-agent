@@ -34,7 +34,7 @@ cleaning:
 
 llm:
   provider: "groq"               # Swappable: groq | openai | ollama
-  model: "openai/gpt-oss-120b"   # Open-weight 120B model hosted on Groq
+  model: "openai/gpt-oss-20b"   # Open-weight 120B model hosted on Groq
   temperature: 0.0
   max_retries: 3
   request_delay_sec: 1.5         # Helps avoid Groq free-tier rate limits
@@ -42,7 +42,7 @@ llm:
 embeddings:
   provider: "huggingface"        # Local open-weight embeddings
   model: "BAAI/bge-small-en-v1.5"
-  device: "cpu"                  # Use "mps" on Apple Silicon if preferred
+  device: "cpu"                  
 
 database:
   url: "sqlite:///data/processed/tickets.db"   # Override via DATABASE_URL in production

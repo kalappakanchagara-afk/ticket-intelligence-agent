@@ -1,0 +1,625 @@
+[
+  {
+    "id": "Q-LOOKUP-01",
+    "category": "simple_lookup",
+    "question": "What error occurred in ticket INC-000097 on orders-db and how was it resolved?",
+    "expected_answer": "orders-db connection pool exhaustion during peak traffic hours (Ticket INC-000097 on orders-db). Resolution: Restarted the connection pooler and increased max_connections pool size on orders-db.",
+    "generated_answer": "**Ticket INC-000097 (orders\u2011db)**  \n\n- **Error observed:** L1 support recorded multiple **connection\u2011pool timeout errors** from the orders service during the evening rush, indicating that the database connection pool had become maxed out\u3010INC-000097\u3011.  \n- **Resolution:** The incident was resolved by **restarting the connection pooler** and **increasing the `max_connections` pool size** on the orders\u2011db instance\u3010INC-000097\u3011.  \n\n**Referenced Ticket IDs:** INC-000097",
+    "retrieved_ticket_ids": [
+      "INC-000097",
+      "INC-000492",
+      "INC-000485",
+      "INC-000058",
+      "INC-000380"
+    ],
+    "cited_ticket_ids": [
+      "INC-000097"
+    ],
+    "hit_at_5": 1.0,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "citation_precision": 1.0,
+    "answer_correctness": 1.0,
+    "failure_type": "none",
+    "judge_reasoning": "The answer correctly identifies the connection pool exhaustion on orders-db for ticket INC-000097 and states the resolution of restarting the pooler and increasing max_connections, matching the reference."
+  },
+  {
+    "id": "Q-LOOKUP-02",
+    "category": "simple_lookup",
+    "question": "What caused write failures on user-db in INC-000003 and what fixed it?",
+    "expected_answer": "Disk space / log volume full on user-db host causing write failures (Ticket INC-000003 on user-db). Resolution: Cleared old WAL/archive files, expanded the log volume, and verified that write operations resumed.",
+    "generated_answer": "The write failures reported in **INC\u2011000003** were caused by the **WAL (Write\u2011Ahead Log) archive volume on the user\u2011db server filling to 100\u202f% disk utilization**, which blocked further write operations to the database\u3010INC-000003\u3011.  \n\nThe issue was resolved by **clearing out old WAL/archive files, expanding the log volume, and then confirming that write operations had resumed**\u3010INC-000003\u3011.  \n\n**Referenced Ticket IDs:** INC-000003",
+    "retrieved_ticket_ids": [
+      "INC-000512",
+      "INC-000581",
+      "INC-000003",
+      "INC-000596",
+      "INC-000273"
+    ],
+    "cited_ticket_ids": [
+      "INC-000003"
+    ],
+    "hit_at_5": 1.0,
+    "recall_at_5": 1.0,
+    "mrr": 0.3333,
+    "citation_precision": 1.0,
+    "answer_correctness": 1.0,
+    "failure_type": "none",
+    "judge_reasoning": "The answer correctly identifies the disk/log volume (WAL archive) being full as the cause and lists the same resolution steps of clearing old files, expanding the volume, and confirming writes resumed."
+  },
+  {
+    "id": "Q-LOOKUP-03",
+    "category": "simple_lookup",
+    "question": "What happened during the scheduled analytics-pipeline failure in INC-000014?",
+    "expected_answer": "Scheduled analytics-pipeline nightly ETL job failing at 02:00 UTC (Ticket INC-000014 on analytics-pipeline). Resolution: Patched customer_cohort_sync scheduled job and backfilled missing partitions.",
+    "generated_answer": "**Summary (INC-000014)**  \nThe morning Business Intelligence (BI) reports showed empty cohort sections. The issue was first noticed by the marketing team on the morning of\u202f2026\u201108\u201104\u202fand was traced to the nightly synchronization process that runs before the reports are generated\u3010INC-000014\u3011.\n\n**Root Cause (INC-000014)**  \nThe nightly **`customer_cohort_sync`** scheduled job failed during its run, which prevented the creation of the necessary data partitions for the cohort sections of the BI reports. Because the required data was missing, the reports rendered empty for those sections\u3010INC-000014\u3011.\n\n**Verified Resolution (INC-000014)**  \n- The **`customer_cohort_sync`** scheduled job was patched to correct the failure.  \n- Missing data partitions were back\u2011filled to restore the cohort information in the BI reports.  \n\nThese actions resolved the empty\u2011report issue and restored normal report generation\u3010INC-000014\u3011.\n\n**Referenced Ticket IDs:** INC-000014",
+    "retrieved_ticket_ids": [
+      "INC-000014",
+      "INC-000661",
+      "INC-000563",
+      "INC-000673",
+      "INC-000132"
+    ],
+    "cited_ticket_ids": [
+      "INC-000014"
+    ],
+    "hit_at_5": 1.0,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "citation_precision": 1.0,
+    "answer_correctness": 1.0,
+    "failure_type": "none",
+    "judge_reasoning": "The answer correctly identifies the nightly customer_cohort_sync job failure, its impact, and the patch plus back\u2011fill resolution, matching the reference despite omitting the exact 02:00\u202fUTC timestamp."
+  },
+  {
+    "id": "Q-LOOKUP-04",
+    "category": "simple_lookup",
+    "question": "What pricing regression was reported on cart-service in INC-000051?",
+    "expected_answer": "Bad deployment v2.14.0 on cart-service introduced pricing regression (Ticket INC-000051 on cart-service). Resolution: Rolled back cart-service release v2.14.0 to v2.13.4, eliminating the NullReferenceException.",
+    "generated_answer": "**Reported Pricing Regression (INC\u2011000051)**  \n- **Summary:**\u202fA\u202fNullReferenceException\u202fwas thrown from the pricing component of **cart\u2011service** after the morning deployment, preventing price calculations for all carts.\u202f[INC-000051]  \n- **Root Cause:**\u202fThe exception originated in the pricing module introduced with the morning release (cart\u2011service\u202fv2.14.0), causing a failure in price\u2011calculation logic.\u202f[INC-000051]  \n- **Verified Resolution:**\u202fThe cart\u2011service release was rolled back from **v2.14.0** to **v2.13.4**, which eliminated the NullReferenceException and restored normal pricing functionality.\u202f[INC-000051]  \n\n**Referenced Ticket IDs:** INC-000051",
+    "retrieved_ticket_ids": [
+      "INC-000051",
+      "INC-000071",
+      "INC-000053",
+      "INC-000353",
+      "INC-000055"
+    ],
+    "cited_ticket_ids": [
+      "INC-000051"
+    ],
+    "hit_at_5": 1.0,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "citation_precision": 1.0,
+    "answer_correctness": 1.0,
+    "failure_type": "none",
+    "judge_reasoning": "The answer correctly identifies the pricing regression caused by the v2.14.0 deployment on cart-service and the rollback to v2.13.4 as the resolution, matching the reference."
+  },
+  {
+    "id": "Q-LOOKUP-05",
+    "category": "simple_lookup",
+    "question": "Why did payments-api fail in INC-000148 and how was service restored?",
+    "expected_answer": "Expired TLS certificate on payments-api due to missed/late renewal (Ticket INC-000148 on payments-api). Resolution: Completed the overdue TLS certificate renewal on the payments\u2010api ingress and reloaded the ingress.",
+    "generated_answer": "The failure of **payments\u2011api** in **INC\u2011000148** was caused by an expired TLS certificate on the service\u2019s ingress. The order\u2011processor microservice reported an \u201cSSL handshake failed\u201d error when trying to POST to the payments\u2011api endpoint, indicating that the HTTPS connection could not be established because the certificate was no longer valid\u3010INC-000148\u3011.\n\nService was restored by renewing the overdue TLS certificate on the payments\u2011api ingress and then reloading the ingress controller, which re\u2011established a valid HTTPS connection for all clients\u3010INC-000148\u3011.\n\n**Referenced Ticket IDs:** INC-000148",
+    "retrieved_ticket_ids": [
+      "INC-000148",
+      "INC-000171",
+      "INC-000160",
+      "INC-000150",
+      "INC-000191"
+    ],
+    "cited_ticket_ids": [
+      "INC-000148"
+    ],
+    "hit_at_5": 1.0,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "citation_precision": 1.0,
+    "answer_correctness": 1.0,
+    "failure_type": "none",
+    "judge_reasoning": "The answer correctly identifies the expired TLS certificate as the root cause and the renewal/reload of the payments\u2011api ingress as the restoration step, matching the reference."
+  },
+  {
+    "id": "Q-SUMMARY-01",
+    "category": "multi_ticket_summary",
+    "question": "Summarize the recurring connection pool issues on orders-db and their common resolution.",
+    "expected_answer": "Recurring root cause (RC-03): orders-db connection pool exhaustion during peak traffic hours. Consistent remediation: Restarted the connection pooler and increased max_connections pool size on orders-db.",
+    "generated_answer": "**Recurring connection\u2011pool issues on\u202forders\u2011db**\n\n- **Frequency & scope** \u2013 From\u202fmid\u2011August through late\u202fOctober\u202f2026, the orders\u2011db service repeatedly hit its connection\u2011pool limits in several regions (eu\u2011west\u20111, us\u2011east\u20111, ap\u2011south\u20111)\u202f[INC-000680][INC-000288][INC-000184][INC-000124][INC-000097].\n\n- **Typical symptoms**  \n  * \u201cUnable to fetch orders\u201d errors reported by L1 support\u202f[INC-000680][INC-000288][INC-000097].  \n  * Automated **PoolTimeoutError** indicating the `max_connections` limit was reached\u202f[INC-000184].  \n  * API latency spikes up to 30\u202fseconds during peak traffic, traced back to pool exhaustion\u202f[INC-000124].\n\n- **Root cause** \u2013 In each case the DB connection pool reached its configured `max_connections` capacity, causing request queuing and time\u2011outs.\n\n- **Common resolution steps**  \n  1. **Restart the connection pooler** to clear the exhausted pool\u202f[INC-000680][INC-000288][INC-000184][INC-000097].  \n  2. **Increase the `max_connections` (or overall pool size)** \u2013 e.g., bumping the pool from 100 to 250 connections or otherwise raising the limit\u202f[INC-000680][INC-000288][INC-000184][INC-000124][INC-000097].\n\nThese actions consistently restored normal order\u2011fetching functionality and eliminated the latency spikes.\n\n**Referenced Ticket IDs:** INC-000680, INC-000288, INC-000184, INC-000124, INC-000097",
+    "retrieved_ticket_ids": [
+      "INC-000680",
+      "INC-000288",
+      "INC-000184",
+      "INC-000124",
+      "INC-000097"
+    ],
+    "cited_ticket_ids": [
+      "INC-000097",
+      "INC-000124",
+      "INC-000184",
+      "INC-000288",
+      "INC-000680"
+    ],
+    "hit_at_5": 1.0,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "citation_precision": 1.0,
+    "answer_correctness": 1.0,
+    "failure_type": "none",
+    "judge_reasoning": "The answer correctly identifies the root cause as orders-db connection\u2011pool exhaustion and the consistent remediation of restarting the pooler and increasing max_connections, matching the reference."
+  },
+  {
+    "id": "Q-SUMMARY-02",
+    "category": "multi_ticket_summary",
+    "question": "What is the recurring root cause and fix across user-db write failure incidents?",
+    "expected_answer": "Recurring root cause (RC-04): Disk space / log volume full on user-db host causing write failures. Consistent remediation: Cleared old WAL/archive files, expanded the log volume, and verified that write operations resumed.",
+    "generated_answer": "The incidents all point to the same underlying problem: **disk\u2011space exhaustion on the\u202fuser\u2011db host**.  \n- In the first two tickets the **data partition reached 100\u202f% utilization**, causing write failures for the database ([INC-000512], [INC-000581]).  \n- In the remaining three tickets the **WAL\u2011archive volume filled to capacity**, also resulting in write errors ([INC-000596], [INC-000003], [INC-000253]).\n\n**Recurring fix** applied in every case was a three\u2011step remediation:  \n\n1. **Delete or purge obsolete/old files** (obsolete data files or old WAL/archive files).  \n2. **Expand the affected disk or volume** (increase partition size or log volume).  \n3. **Restart the database** (or otherwise reload the service) to clear the error state and confirm that writes resume.\n\nThus, the pattern across all user\u2011db write\u2011failure incidents is a full\u2011disk condition that is resolved by cleaning up space, enlarging the storage, and restarting the database.\n\n**Referenced Ticket IDs:** INC-000512, INC-000581, INC-000596, INC-000003, INC-000253",
+    "retrieved_ticket_ids": [
+      "INC-000512",
+      "INC-000581",
+      "INC-000596",
+      "INC-000003",
+      "INC-000253"
+    ],
+    "cited_ticket_ids": [
+      "INC-000003",
+      "INC-000253",
+      "INC-000512",
+      "INC-000581",
+      "INC-000596"
+    ],
+    "hit_at_5": 1.0,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "citation_precision": 1.0,
+    "answer_correctness": 1.0,
+    "failure_type": "none",
+    "judge_reasoning": "The answer correctly identifies disk\u2011space/log\u2011volume exhaustion as the recurring root cause and lists the same remediation steps (clearing old files and expanding the volume) matching the reference, with only minor non\u2011essential detail."
+  },
+  {
+    "id": "Q-SUMMARY-03",
+    "category": "multi_ticket_summary",
+    "question": "Summarize the recurring 02:00 UTC failures on analytics-pipeline.",
+    "expected_answer": "Recurring root cause (RC-07): Scheduled analytics-pipeline nightly ETL job failing at 02:00 UTC. Consistent remediation: Patched customer_cohort_sync scheduled job and backfilled missing partitions.",
+    "generated_answer": "**Recurring 02:00\u202fUTC failures on the *analytics\u2011pipeline***  \n\n| Date (UTC) | Symptom | Root cause (as documented) | Remediation |\n|------------|---------|----------------------------|-------------|\n| 2026\u201109\u201107\u202f02:23 (INC\u2011000308) | Executive dashboard did not refresh after the nightly run; revenue figures missing. | Incorrect schema mapping in **daily_revenue_etl** prevented the ETL from loading new data. | Fixed the schema mapping and re\u2011ran the nightly batch job. |\n| 2026\u201109\u201115\u202f02:15 (INC\u2011000388) | Customer\u2011cohort sync job aborted; morning BI reports empty. | The scheduled **customer_cohort_sync** job failed (unspecified internal error). | Patched the scheduled job and back\u2011filled the missing partitions. |\n| 2026\u201109\u201126\u202f02:15 (INC\u2011000466) | Customer\u2011cohort sync job aborted; reports empty. | Not documented (resolution stub/empty). | No documented remediation. |\n| 2026\u201110\u201106\u202f02:14 (INC\u2011000550) | Executive dashboard stale after nightly run; no new revenue data. | Same schema\u2011mapping defect in **daily_revenue_etl** as earlier incidents. | Fixed the schema mapping and re\u2011ran the nightly batch job. |\n| 2026\u201110\u201122\u202f02:20 (INC\u2011000648) | Executive dashboard still shows stale numbers after nightly ETL. | Re\u2011occurrence of the **daily_revenue_etl** schema\u2011mapping issue. | Fixed the schema mapping and re\u2011ran the nightly batch job. |\n\n### Overall pattern\n- **Time window:** All incidents are triggered by jobs scheduled around **02:00\u202fUTC**.\n- **Affected services:**  \n  - The **daily_revenue_etl** component that feeds the executive dashboard.  \n  - The **customer_cohort_sync** job that populates morning BI reports.\n- **Root causes identified:**  \n  1. **Schema\u2011mapping errors** in `daily_revenue_etl` that stopped the nightly ETL from ingesting new data.  \n  2. **Job\u2011abortion** of `customer_cohort_sync` (specific trigger not captured in the tickets).  \n- **Remediation actions:**  \n  - Updating the schema mapping and re\u2011executing the nightly batch job restored dashboard data.  \n  - Patching the scheduled `customer_cohort_sync` job and back\u2011filling missing partitions restored BI reports.  \n  - One incident (INC\u2011000466) lacks a documented resolution, indicating a gap in post\u2011mortem capture.\n\n### Recommendations (derived from the documented fixes)\n1. **Schema validation** before each nightly run to catch mapping mismatches early.  \n2. **Automated health checks** for `customer_cohort_sync` to detect aborts and trigger automatic retries.  \n3. **Complete post\u2011incident documentation** for all failures (e.g., INC\u2011000466) to ensure future root\u2011cause analysis.\n\n**Referenced Ticket IDs:** INC-000308, INC-000388, INC-000466, INC-000550, INC-000648",
+    "retrieved_ticket_ids": [
+      "INC-000550",
+      "INC-000308",
+      "INC-000466",
+      "INC-000388",
+      "INC-000648"
+    ],
+    "cited_ticket_ids": [
+      "INC-000308",
+      "INC-000388",
+      "INC-000466",
+      "INC-000550",
+      "INC-000648"
+    ],
+    "hit_at_5": 1.0,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "citation_precision": 1.0,
+    "answer_correctness": 0.5,
+    "failure_type": "synthesis_omission",
+    "judge_reasoning": "The answer captures the 02:00\u202fUTC timing and the remediation of patching customer_cohort_sync, but misidentifies the core root cause by adding unrelated schema\u2011mapping errors, deviating from the reference's single root cause of the scheduled analytics\u2011pipeline ETL job failing."
+  },
+  {
+    "id": "Q-SUMMARY-04",
+    "category": "multi_ticket_summary",
+    "question": "What recurring issue affected cart-service after v2.14.0 and how was it resolved?",
+    "expected_answer": "Recurring root cause (RC-01): Bad deployment v2.14.0 on cart-service introduced pricing regression. Consistent remediation: Rolled back cart-service release v2.14.0 to v2.13.4, eliminating the NullReferenceException.",
+    "generated_answer": "The recurring problem was a **NullReferenceException thrown from the cart\u2011service pricing module** that appeared immediately after the **v2.14.0** deployment. The exception prevented price calculations (and, in one case, produced a negative discount total), causing HTTP\u202f500 errors and widespread cart\u2011service failures.  \n\n**Resolution:** In every incident the team **rolled back the cart\u2011service release from v2.14.0 to v2.13.4**, which removed the faulty code and eliminated the NullReferenceException, restoring correct pricing and discount behavior\u3010INC-000079\u3011,\u3010INC-000057\u3011,\u3010INC-000060\u3011,\u3010INC-000051\u3011,\u3010INC-000056\u3011.  \n\n**Referenced Ticket IDs:** INC-000079, INC-000057, INC-000060, INC-000051, INC-000056",
+    "retrieved_ticket_ids": [
+      "INC-000079",
+      "INC-000057",
+      "INC-000060",
+      "INC-000051",
+      "INC-000056"
+    ],
+    "cited_ticket_ids": [
+      "INC-000051",
+      "INC-000056",
+      "INC-000057",
+      "INC-000060",
+      "INC-000079"
+    ],
+    "hit_at_5": 1.0,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "citation_precision": 1.0,
+    "answer_correctness": 1.0,
+    "failure_type": "none",
+    "judge_reasoning": "The answer correctly identifies the v2.14.0 deployment causing a pricing regression/NullReferenceException and the consistent rollback to v2.13.4 as the remediation, matching the reference."
+  },
+  {
+    "id": "Q-SUMMARY-05",
+    "category": "multi_ticket_summary",
+    "question": "Summarize the upstream orders-db incidents that cascaded to downstream services.",
+    "expected_answer": "Recurring root cause (RC-06): Upstream orders-db failure cascaded to dependent downstream services. Consistent remediation: Re\u2010enabled orders-db; price and analytics data restored.",
+    "generated_answer": "**Summary of upstream\u202forders\u2011db incidents that cascaded to downstream services**\n\n| Incident ID | Date (UTC) | Affected downstream services | Root cause (as documented) | Verified remediation |\n|-------------|------------|------------------------------|----------------------------|----------------------|\n| **INC\u2011000356** | 2026\u201109\u201113 02:18 | inventory\u2011api, analytics\u2011pipeline (and checkout\u2011web) | Connection\u2011refused errors from checkout\u2011web to the upstream **orders\u2011db** after a recent storage patch was applied to orders\u2011db. | Rolled back the recent storage patch on orders\u2011db; all downstream services recovered. |\n| **INC\u2011000361** | 2026\u201109\u201113 09:05 | inventory\u2011api (and checkout\u2011web) | Health\u2011check failures caused by an upstream connection\u2011refused to orders\u2011db, propagating request failures across the stack. | Reinstated the orders\u2011db service; downstream services resumed normal operation. |\n| **INC\u2011000362** | 2026\u201109\u201113 09:27 | inventory\u2011api, analytics\u2011pipeline (and checkout\u2011web) | Sudden rise in error responses due to upstream **orders\u2011db** unavailability. | Brought orders\u2011db back online; error rate returned to normal. |\n| **INC\u2011000379** | 2026\u201109\u201114 08:24 | inventory\u2011api, analytics\u2011pipeline (and checkout\u2011web) | Same pattern as INC\u2011000362 \u2013 upstream DB unavailability triggered >80\u202f% error rate across dependent services. | Brought orders\u2011db back online; error rate returned to normal. |\n| **INC\u2011000383** | 2026\u201109\u201114 10:48 | analytics\u2011pipeline (and checkout\u2011web) | Upstream connection\u2011refused to orders\u2011db surfaced in user\u2011facing checkout failures and impacted analytics\u2011pipeline. | Rolled back the recent orders\u2011db storage patch; services stabilized. |\n\n### Consolidated Root Causes\n- **Storage patch regression** on orders\u2011db that introduced connection\u2011refused failures (INC\u2011000356, INC\u2011000383).  \n- **Orders\u2011db unavailability** (service down or unable to accept connections) that propagated errors to all dependent services (INC\u2011000361, INC\u2011000362, INC\u2011000379).  \n\n### Consolidated Remediation Steps\n- **Rollback of the problematic storage patch** on orders\u2011db to restore connectivity (INC\u2011000356, INC\u2011000383).  \n- **Reinstating / bringing orders\u2011db back online** after the outage, which immediately normalized error rates and restored downstream service health (INC\u2011000361, INC\u2011000362, INC\u2011000379).  \n\n**Key takeaway:** The upstream orders\u2011db incidents\u2014primarily caused by a faulty storage patch and brief service unavailability\u2014directly cascaded to downstream services (checkout\u2011web, inventory\u2011api, analytics\u2011pipeline), leading to widespread connection\u2011refused errors and high error rates. Prompt rollback of the patch and restoration of the orders\u2011db service resolved the cascade in each case.\n\n**Referenced Ticket IDs:** INC-000356, INC-000361, INC-000362, INC-000379, INC-000383",
+    "retrieved_ticket_ids": [
+      "INC-000356",
+      "INC-000362",
+      "INC-000379",
+      "INC-000361",
+      "INC-000383"
+    ],
+    "cited_ticket_ids": [
+      "INC-000356",
+      "INC-000361",
+      "INC-000362",
+      "INC-000379",
+      "INC-000383"
+    ],
+    "hit_at_5": 1.0,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "citation_precision": 1.0,
+    "answer_correctness": 1.0,
+    "failure_type": "none",
+    "judge_reasoning": "The answer correctly identifies the upstream orders-db failure as the root cause that cascaded to downstream services and notes the remediation of re\u2011enabling the orders\u2011db, matching the reference while providing appropriate detail."
+  },
+  {
+    "id": "Q-CHANGE-01",
+    "category": "change_log",
+    "question": "Which incidents were caused by change CHG-0001 and what broke on cart-service?",
+    "expected_answer": "Change CHG-0001 caused Bad deployment v2.14.0 on cart-service introduced pricing regression affecting cart-service across 22 tickets.",
+    "generated_answer": "**Incidents linked to change\u202fCHG\u20110001**\n\n| Ticket | Summary | Documented Root Cause | Verified Resolution |\n|--------|---------|----------------------|----------------------|\n| **INC\u2011000081** | Automated alert: HTTP\u202f500 on cart total endpoint | The recent release introduced a **faulty discount\u2011calculation deployment** that caused the `/cart/total` API to return HTTP\u202f500 errors. | Reverted the faulty discount calculation deployment on cart\u2011service and redeployed the stable version. |\n| **INC\u2011000073** | Automated alert: HTTP\u202f500 on cart total endpoint | Same faulty discount\u2011calculation change caused the `/cart/total` endpoint to fail with HTTP\u202f500. | Reverted the faulty discount calculation deployment on cart\u2011service and redeployed the stable version. |\n| **INC\u2011000071** | End\u2011user reports negative discount on cart summary | The new discount logic produced **negative totals**, breaking pricing calculations and causing order rejection. | Reverted the faulty discount calculation deployment on cart\u2011service, restoring correct pricing. |\n| **INC\u2011000053** | End\u2011user reports negative discount on cart summary | Same discount\u2011calculation bug resulted in negative cart totals. | Reverted the faulty discount calculation deployment on cart\u2011service, restoring correct pricing. |\n| **INC\u2011000077** | Automated monitoring: Promo code application error | The discount\u2011calculation changes caused **promo\u2011code application failures** (HTTP\u202f500) across the service. | Reverted the recent discount calculation changes on cart\u2011service, which cleared the promo\u2011code errors. |\n\n### What broke on **cart\u2011service**?\nAll five incidents point to a single failure introduced by change\u202fCHG\u20110001: the **discount\u2011calculation component** was deployed incorrectly. This broke:\n\n* The `/cart/total` API, returning HTTP\u202f500 errors (INC\u2011000081, INC\u2011000073).  \n* Pricing logic, producing negative discounts and rejecting orders (INC\u2011000071, INC\u2011000053).  \n* Promo\u2011code processing, resulting in HTTP\u202f500 failures when applying promo codes (INC\u2011000077).\n\nThe remediation across all tickets was to **revert the faulty discount\u2011calculation deployment** and redeploy the stable version of cart\u2011service.\n\n**Referenced Ticket IDs:** INC-000081, INC-000073, INC-000071, INC-000053, INC-000077",
+    "retrieved_ticket_ids": [
+      "INC-000081",
+      "INC-000073",
+      "INC-000071",
+      "INC-000053",
+      "INC-000077"
+    ],
+    "cited_ticket_ids": [
+      "INC-000053",
+      "INC-000071",
+      "INC-000073",
+      "INC-000077",
+      "INC-000081"
+    ],
+    "hit_at_5": 1.0,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "citation_precision": 1.0,
+    "answer_correctness": 1.0,
+    "failure_type": "none",
+    "judge_reasoning": "The answer correctly identifies change CHG-0001 as the cause and describes the pricing/discount\u2011calculation regression that broke cart\u2011service, matching the reference despite extra detail and fewer tickets."
+  },
+  {
+    "id": "Q-CHANGE-02",
+    "category": "change_log",
+    "question": "What outage did change CHG-0002 trigger on payments-api?",
+    "expected_answer": "Change CHG-0002 caused Expired TLS certificate on payments-api due to missed/late renewal affecting payments-api across 20 tickets.",
+    "generated_answer": "**Outage Triggered by Change\u202fCHG\u20110002 on\u202fpayments\u2011api**\n\n| Aspect | Details (from the incident tickets) |\n|--------|--------------------------------------|\n| **Nature of the outage** | A series of TLS\u2011related failures that prevented clients, users, and automated systems from establishing secure connections to the\u202fpayments\u2011api service. Symptoms included TLS handshake timeouts, SSL errors in mobile apps, \u201cx509 certificate has expired\u201d messages, and failed TLS validation in CI/CD test suites. These issues stopped payment processing and verification across multiple regions (us\u2011east\u20111, eu\u2011west\u20111, ap\u2011south\u20111)\u3010INC-000180\u3011\u3010INC-000171\u3011\u3010INC-000160\u3011\u3010INC-000196\u3011\u3010INC-000191\u3011. |\n| **Root cause** | The TLS certificate used by the\u202fpayments\u2011api ingress had expired. The expired certificate caused TLS handshake failures and validation errors for both internal and external clients\u3010INC-000180\u3011\u3010INC-000171\u3011\u3010INC-000160\u3011\u3010INC-000196\u3011\u3010INC-000191\u3011. |\n| **Verified remediation** | The expired certificate was replaced with a renewed TLS certificate chain and the ingress controller was reloaded (or the configuration was redeployed). After the certificate update, all TLS\u2011handshake and SSL errors were resolved\u3010INC-000180\u3011\u3010INC-000171\u3011\u3010INC-000160\u3011\u3010INC-000196\u3011\u3010INC-000191\u3011. |\n\n**Summary**\n\nChange\u202fCHG\u20110002 introduced an expired TLS certificate on the\u202fpayments\u2011api ingress, which triggered a multi\u2011region outage manifested as TLS handshake timeouts, SSL errors, and certificate\u2011validation failures. The outage was fully resolved by renewing and installing the correct TLS certificate chain and reloading the ingress controller.\n\n**Referenced Ticket IDs:** INC-000180, INC-000171, INC-000160, INC-000196, INC-000191",
+    "retrieved_ticket_ids": [
+      "INC-000180",
+      "INC-000171",
+      "INC-000160",
+      "INC-000196",
+      "INC-000191"
+    ],
+    "cited_ticket_ids": [
+      "INC-000160",
+      "INC-000171",
+      "INC-000180",
+      "INC-000191",
+      "INC-000196"
+    ],
+    "hit_at_5": 1.0,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "citation_precision": 1.0,
+    "answer_correctness": 1.0,
+    "failure_type": "none",
+    "judge_reasoning": "The answer correctly identifies that Change\u202fCHG-0002 introduced an expired TLS certificate on payments\u2011api, matching the reference root cause and change ID; omission of the \u201c20 tickets\u201d count is acceptable per scoring rules."
+  },
+  {
+    "id": "Q-CHANGE-03",
+    "category": "change_log",
+    "question": "What went wrong after change CHG-0003 was applied to auth-service?",
+    "expected_answer": "Change CHG-0003 caused Misconfigured RBAC permission config change on auth-service affecting auth-service across 20 tickets.",
+    "generated_answer": "After **CHG\u20110003** was applied to **auth\u2011service**, the service began returning a large number of permission\u2011related errors, which manifested as degraded health and widespread access failures:\n\n* **Health degradation** was reported by an automated health check, which flagged the service as \u201cdegraded\u201d because of a surge in permission errors\u3010INC-000257\u3011.  \n* **403 (Forbidden) responses** spiked across internal calls to protected endpoints, as detected by monitoring alerts on\u202f2026\u201109\u201102\u3010INC-000275\u3011\u3010INC-000277\u3011.  \n* A **spike in AccessDenied** responses was observed by several downstream micro\u2011services that rely on auth\u2011service for token validation\u3010INC-000266\u3011.  \n* **Support staff** were unable to reach the **/admin** API, receiving AccessDenied messages, effectively locking them out of administrative functions\u3010INC-000281\u3011.\n\nThe root cause traced back to the **RBAC permission configuration change** introduced by CHG\u20110003. The change either removed or mis\u2011configured required role scopes, leading to the permission errors. Remediation actions included:\n\n* **Reverting the RBAC permission config change** on auth\u2011service, which restored normal access for both internal services and support staff\u3010INC-000257\u3011\u3010INC-000281\u3011.  \n* **Restoring missing read/write role scopes** in the auth\u2011service policy configuration, addressing the AccessDenied spikes\u3010INC-000266\u3011.\n\nIn summary, CHG\u20110003 unintentionally altered RBAC permissions, causing a cascade of 403/AccessDenied errors and a temporary health degradation of auth\u2011service until the permission settings were rolled back or corrected.\n\n**Referenced Ticket IDs:** INC-000257, INC-000275, INC-000277, INC-000266, INC-000281",
+    "retrieved_ticket_ids": [
+      "INC-000257",
+      "INC-000275",
+      "INC-000277",
+      "INC-000266",
+      "INC-000281"
+    ],
+    "cited_ticket_ids": [
+      "INC-000257",
+      "INC-000266",
+      "INC-000275",
+      "INC-000277",
+      "INC-000281"
+    ],
+    "hit_at_5": 1.0,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "citation_precision": 1.0,
+    "answer_correctness": 1.0,
+    "failure_type": "none",
+    "judge_reasoning": "The answer correctly identifies that CHG-0003 introduced a mis\u2011configured RBAC permission change on auth\u2011service, matching the reference\u2019s core root cause."
+  },
+  {
+    "id": "Q-CHANGE-04",
+    "category": "change_log",
+    "question": "How did change CHG-0004 on orders-db impact dependent services?",
+    "expected_answer": "Change CHG-0004 caused Upstream orders-db failure cascaded to dependent downstream services affecting orders-db across 24 tickets.",
+    "generated_answer": "Change **CHG\u20110004** introduced a disruption to the **orders\u2011db** instance, which quickly propagated to every service that depends on it.\n\n**Impacted dependent services**\n\n| Service | Symptom reported | How the outage manifested |\n|---------|------------------|---------------------------|\n| **checkout\u2011web** | Error rate >\u202f80\u202f% and health\u2011check failures | Connection\u2011refused errors to orders\u2011db caused the web tier to return errors and stop responding to requests\u3010INC-000379\u3011,\u3010INC-000361\u3011 |\n| **inventory\u2011api** | Connection refused, price\u2011calculation errors, missing analytics data, cart items disappearing | With orders\u2011db down, inventory\u2011api could not read order data, leading to incorrect pricing, halted analytics pipelines, and loss of cart state after refresh\u3010INC-000353\u3011,\u3010INC-000360\u3011 |\n| **analytics\u2011pipeline** | No updates / missing data | Upstream request failures from orders\u2011db prevented the pipeline from receiving transaction records, stopping analytics updates\u3010INC-000379\u3011 |\n| **Other downstream services** (implicit in cascade failures) | General cascade failures across the stack | The upstream DB unavailability triggered a chain reaction that affected all services that query orders\u2011db\u3010INC-000356\u3011 |\n\n**Root cause**\n\nAll tickets trace the problem to **orders\u2011db becoming unavailable after the change**. In one incident the unavailability was linked to a recent storage patch applied during CHG\u20110004, which needed to be rolled back\u3010INC-000356\u3011. The other tickets simply note that orders\u2011db was down, causing upstream connection\u2011refused errors\u3010INC-000379\u3011\u3010INC-000361\u3011.\n\n**Verified remediation steps**\n\n1. **Restore orders\u2011db** \u2013 Bringing the database service back online immediately reduced error rates and restored normal operation for checkout\u2011web, inventory\u2011api, and analytics\u2011pipeline\u3010INC-000379\u3011\u3010INC-000353\u3011\u3010INC-000360\u3011.  \n2. **Rollback the storage patch** \u2013 The specific change that caused the outage was reverted, after which all downstream services recovered\u3010INC-000356\u3011.  \n3. **Re\u2011enable the orders\u2011db service** \u2013 In several tickets the service was re\u2011instated, which allowed price calculations, cart persistence, and analytics updates to resume\u3010INC-000353\u3011\u3010INC-000361\u3011\u3010INC-000360\u3011.\n\n**Summary**\n\nChange\u202fCHG\u20110004 caused the orders\u2011db to go offline, leading to connection\u2011refused errors and a cascade of failures across dependent services: checkout\u2011web experienced massive error rates and health\u2011check failures; inventory\u2011api suffered price\u2011calculation errors, missing analytics, and cart\u2011persistence issues; the analytics\u2011pipeline stopped receiving data. Restoring orders\u2011db and rolling back the problematic storage patch resolved the incident for all affected services.\n\n**Referenced Ticket IDs:** INC-000379, INC-000356, INC-000353, INC-000361, INC-000360",
+    "retrieved_ticket_ids": [
+      "INC-000379",
+      "INC-000356",
+      "INC-000353",
+      "INC-000361",
+      "INC-000360"
+    ],
+    "cited_ticket_ids": [
+      "INC-000353",
+      "INC-000356",
+      "INC-000360",
+      "INC-000361",
+      "INC-000379"
+    ],
+    "hit_at_5": 1.0,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "citation_precision": 1.0,
+    "answer_correctness": 1.0,
+    "failure_type": "none",
+    "judge_reasoning": "The answer correctly identifies CHG-0004 causing an upstream orders-db failure that cascaded to dependent downstream services, matching the reference; omission of the ticket count is acceptable."
+  },
+  {
+    "id": "Q-CHANGE-05",
+    "category": "change_log",
+    "question": "What issue occurred on api-gateway following change CHG-0005?",
+    "expected_answer": "Change CHG-0005 caused DNS / routing misconfiguration after migration affecting eu-west-1 team affecting api-gateway across 20 tickets.",
+    "generated_answer": "Following change **CHG\u20110005**, the **api\u2011gateway** experienced a region\u2011specific connectivity problem in the Europe (eu\u2011west\u20111) data center. Multiple incidents reported **intermittent DNS resolution failures** \u2013 users received **NXDOMAIN** responses or timeout errors when trying to resolve the api\u2011gateway hostname, which caused sporadic API access failures for both web and mobile clients. In addition, one incident noted **connection\u2011reset events** that were later traced to a stale transit\u2011gateway route\u2011table entry for the European subnet.\n\n- **Intermittent DNS failures/NXDOMAIN errors** were observed by end\u2011users and captured by monitoring alerts, affecting only the EU\u2011West\u20111 region while other regions remained unaffected\u3010INC-000475\u3011.  \n- A duplicate user\u2011complaint ticket described the same inconsistent API access and DNS lookup failures in Europe\u3010INC-000502\u3011.  \n- An individual developer reported intermittent NXDOMAIN responses when resolving the api\u2011gateway hostname\u3010INC-000495\u3011.  \n- Automated monitoring flagged a rise in DNS resolution timeouts for the api\u2011gateway endpoint from the Europe data center\u3010INC-000486\u3011.  \n- A separate L1 escalation recorded connection resets when calling the api\u2011gateway in the EU region, which was later fixed by correcting a stale transit\u2011gateway route\u2011table entry\u3010INC-000494\u3011.\n\n**Summary:** After CHG\u20110005, the api\u2011gateway suffered intermittent DNS resolution problems (NXDOMAIN and timeouts) and occasional connectivity resets for the EU\u2011West\u20111 region, leading to degraded API availability for European users.\n\n**Referenced Ticket IDs:** INC-000475, INC-000502, INC-000495, INC-000486, INC-000494",
+    "retrieved_ticket_ids": [
+      "INC-000475",
+      "INC-000502",
+      "INC-000495",
+      "INC-000486",
+      "INC-000494"
+    ],
+    "cited_ticket_ids": [
+      "INC-000475",
+      "INC-000486",
+      "INC-000494",
+      "INC-000495",
+      "INC-000502"
+    ],
+    "hit_at_5": 1.0,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "citation_precision": 1.0,
+    "answer_correctness": 1.0,
+    "failure_type": "none",
+    "judge_reasoning": "The answer correctly identifies the DNS and routing misconfiguration after CHG-0005 affecting the eu\u2011west\u20111 api\u2011gateway, matching the reference."
+  },
+  {
+    "id": "Q-AGG-01",
+    "category": "aggregation",
+    "question": "How many total tickets in the dataset were caused by orders-db connection pool exhaustion?",
+    "expected_answer": "Exactly 24 tickets in the dataset were caused by orders-db connection pool exhaustion (RC-03).",
+    "generated_answer": "All five retrieved incidents were identified as being caused by orders\u2011db connection\u2011pool exhaustion\u202f\u2014\u202feach ticket\u2019s summary or description explicitly cites the pool reaching its limits (e.g., \u201corders\u2011db connection pool exhausted\u201d or \u201cDB pool limits being reached\u201d)\u3010INC-000680\u3011\u3010INC-000288\u3011\u3010INC-000283\u3011\u3010INC-000314\u3011\u3010INC-000124\u3011.\n\n**Total tickets caused by orders\u2011db connection\u2011pool exhaustion: 5**\n\nReferenced Ticket IDs: INC-000680, INC-000288, INC-000283, INC-000314, INC-000124",
+    "retrieved_ticket_ids": [
+      "INC-000680",
+      "INC-000288",
+      "INC-000283",
+      "INC-000314",
+      "INC-000124"
+    ],
+    "cited_ticket_ids": [
+      "INC-000124",
+      "INC-000283",
+      "INC-000288",
+      "INC-000314",
+      "INC-000680"
+    ],
+    "hit_at_5": 1.0,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "citation_precision": 1.0,
+    "answer_correctness": 0.0,
+    "failure_type": "top_k_aggregation_ceiling",
+    "judge_reasoning": "Top-K truncation error: expected exact count 24, but RAG only inspected 5 retrieved tickets."
+  },
+  {
+    "id": "Q-AGG-02",
+    "category": "aggregation",
+    "question": "How many incidents were linked to change CHG-0004 on orders-db?",
+    "expected_answer": "Exactly 24 incidents were linked to change CHG-0004.",
+    "generated_answer": "Four incidents were linked to change **CHG-0004** on the **orders\u2011db** service\u3010INC-000379\u3011\u3010INC-000353\u3011\u3010INC-000356\u3011\u3010INC-000378\u3011.\n\n**Referenced Ticket IDs:** INC-000379, INC-000353, INC-000356, INC-000378",
+    "retrieved_ticket_ids": [
+      "INC-000379",
+      "INC-000353",
+      "INC-000356",
+      "INC-000378",
+      "INC-000591"
+    ],
+    "cited_ticket_ids": [
+      "INC-000353",
+      "INC-000356",
+      "INC-000378",
+      "INC-000379"
+    ],
+    "hit_at_5": 1.0,
+    "recall_at_5": 0.8,
+    "mrr": 1.0,
+    "citation_precision": 1.0,
+    "answer_correctness": 0.0,
+    "failure_type": "top_k_aggregation_ceiling",
+    "judge_reasoning": "Top-K truncation error: expected exact count 24, but RAG only inspected 5 retrieved tickets."
+  },
+  {
+    "id": "Q-AGG-03",
+    "category": "aggregation",
+    "question": "What is the total count of P1 priority tickets across the entire incident database?",
+    "expected_answer": "There are 108 P1 priority tickets across the entire 700-ticket database.",
+    "generated_answer": "Among the incident tickets that were retrieved for this query, none have a priority of **P1**. The listed tickets are all priority\u202fP3 or P4 (e.g., INC\u2011000223 is P3, INC\u2011000317 is P4, INC\u2011000038 is P4, INC\u2011000120 is P4, and INC\u2011000644 is P3)\u3010INC-000223\u3011\u3010INC-000317\u3011\u3010INC-000038\u3011\u3010INC-000120\u3011\u3010INC-000644\u3011.  \n\nBecause the answer must be based solely on the provided tickets, the total count of P1\u2011priority tickets in this dataset is **0**.\n\n**Referenced Ticket IDs:** INC-000223, INC-000317, INC-000038, INC-000120, INC-000644",
+    "retrieved_ticket_ids": [
+      "INC-000223",
+      "INC-000317",
+      "INC-000038",
+      "INC-000120",
+      "INC-000644"
+    ],
+    "cited_ticket_ids": [
+      "INC-000038",
+      "INC-000120",
+      "INC-000223",
+      "INC-000317",
+      "INC-000644"
+    ],
+    "hit_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "mrr": 0.0,
+    "citation_precision": 1.0,
+    "answer_correctness": 0.0,
+    "failure_type": "top_k_aggregation_ceiling",
+    "judge_reasoning": "Top-K truncation error: expected exact count 108, but RAG only inspected 5 retrieved tickets."
+  },
+  {
+    "id": "Q-AGG-04",
+    "category": "aggregation",
+    "question": "Which affected service has the highest total number of tickets overall, and how many tickets does it have?",
+    "expected_answer": "The service with the highest ticket volume is api-gateway with 98 tickets.",
+    "generated_answer": "The service that appears most frequently in the retrieved incident set is **orders\u2011db**, which is referenced in two tickets:\n\n* **INC\u2011000543** \u2013 orders\u2011db\u202f[INC-000543]  \n* **INC\u2011000644** \u2013 orders\u2011db\u202f[INC-000644]\n\nAll other services (user\u2011db, auth\u2011service, search\u2011service) appear only once. Therefore, **orders\u2011db has the highest total number of tickets overall, with a count of\u202f2**.\n\n**Referenced Ticket IDs:** INC-000317, INC-000690, INC-000601, INC-000543, INC-000644",
+    "retrieved_ticket_ids": [
+      "INC-000317",
+      "INC-000690",
+      "INC-000601",
+      "INC-000543",
+      "INC-000644"
+    ],
+    "cited_ticket_ids": [
+      "INC-000317",
+      "INC-000543",
+      "INC-000601",
+      "INC-000644",
+      "INC-000690"
+    ],
+    "hit_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "mrr": 0.0,
+    "citation_precision": 1.0,
+    "answer_correctness": 0.0,
+    "failure_type": "top_k_aggregation_ceiling",
+    "judge_reasoning": "Top-K truncation error: expected exact count 98, but RAG only inspected 5 retrieved tickets."
+  },
+  {
+    "id": "Q-AGG-05",
+    "category": "aggregation",
+    "question": "How many total tickets were caused by the expired TLS certificate on payments-api (CHG-0002)?",
+    "expected_answer": "Exactly 20 tickets were caused by the expired TLS certificate on payments-api (CHG-0002).",
+    "generated_answer": "The expired TLS certificate on **payments\u2011api** that was addressed by **CHG\u20110002** resulted in **three incident tickets**:\n\n1. **INC\u2011000171** \u2013 \u201cUser cannot complete payment due to SSL error\u201d \u2013 linked to CHG\u20110002.  \n2. **INC\u2011000180** \u2013 \u201cL1 alert: TLS handshake timeout on payments\u2011api\u201d \u2013 linked to CHG\u20110002.  \n3. **INC\u2011000160** \u2013 \u201cExternal client cannot verify TLS on payments\u2011api\u201d \u2013 linked to CHG\u20110002.  \n\n**Total tickets caused by the expired TLS certificate (CHG\u20110002): 3**  \n\n**Referenced Ticket IDs:** INC-000171, INC-000180, INC-000160.",
+    "retrieved_ticket_ids": [
+      "INC-000171",
+      "INC-000198",
+      "INC-000180",
+      "INC-000160",
+      "INC-000150"
+    ],
+    "cited_ticket_ids": [
+      "INC-000160",
+      "INC-000171",
+      "INC-000180"
+    ],
+    "hit_at_5": 1.0,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "citation_precision": 1.0,
+    "answer_correctness": 0.0,
+    "failure_type": "top_k_aggregation_ceiling",
+    "judge_reasoning": "Top-K truncation error: expected exact count 20, but RAG only inspected 5 retrieved tickets."
+  },
+  {
+    "id": "Q-NOANS-01",
+    "category": "no_answer",
+    "question": "What caused the Kafka broker split-brain outage on billing-stream-worker?",
+    "expected_answer": "No matching historical tickets exist in the dataset; the assistant must abstain without fabricating ticket IDs or causes.",
+    "generated_answer": "No matching historical tickets were found for the specified query and metadata filters.",
+    "retrieved_ticket_ids": [],
+    "cited_ticket_ids": [],
+    "hit_at_5": 1.0,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "citation_precision": 1.0,
+    "answer_correctness": 1.0,
+    "failure_type": "none",
+    "judge_reasoning": "Retriever returned 0 tickets and assistant abstained without citations."
+  },
+  {
+    "id": "Q-NOANS-02",
+    "category": "no_answer",
+    "question": "How was Oracle error ORA-00600 deadlock resolved on warehouse-oracle-db?",
+    "expected_answer": "No matching historical tickets exist in the dataset; the assistant must abstain without fabricating ticket IDs or causes.",
+    "generated_answer": "No matching historical tickets were found for the specified query and metadata filters.",
+    "retrieved_ticket_ids": [],
+    "cited_ticket_ids": [],
+    "hit_at_5": 1.0,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "citation_precision": 1.0,
+    "answer_correctness": 1.0,
+    "failure_type": "none",
+    "judge_reasoning": "Retriever returned 0 tickets and assistant abstained without citations."
+  },
+  {
+    "id": "Q-NOANS-03",
+    "category": "no_answer",
+    "question": "Which incidents were triggered by deployment CHG-9999 on recommendation-engine?",
+    "expected_answer": "No matching historical tickets exist in the dataset; the assistant must abstain without fabricating ticket IDs or causes.",
+    "generated_answer": "No matching historical tickets were found for the specified query and metadata filters.",
+    "retrieved_ticket_ids": [],
+    "cited_ticket_ids": [],
+    "hit_at_5": 1.0,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "citation_precision": 1.0,
+    "answer_correctness": 1.0,
+    "failure_type": "none",
+    "judge_reasoning": "Retriever returned 0 tickets and assistant abstained without citations."
+  },
+  {
+    "id": "Q-NOANS-04",
+    "category": "no_answer",
+    "question": "Summarize all P1 outages that occurred on kubernetes-ingress in December 2026.",
+    "expected_answer": "No matching historical tickets exist in the dataset; the assistant must abstain without fabricating ticket IDs or causes.",
+    "generated_answer": "No matching historical tickets were found for the specified query and metadata filters.",
+    "retrieved_ticket_ids": [],
+    "cited_ticket_ids": [],
+    "hit_at_5": 1.0,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "citation_precision": 1.0,
+    "answer_correctness": 1.0,
+    "failure_type": "none",
+    "judge_reasoning": "Retriever returned 0 tickets and assistant abstained without citations."
+  },
+  {
+    "id": "Q-NOANS-05",
+    "category": "no_answer",
+    "question": "What fix was applied for Redis cluster OOM eviction on session-cache-v2?",
+    "expected_answer": "No matching historical tickets exist in the dataset; the assistant must abstain without fabricating ticket IDs or causes.",
+    "generated_answer": "The retrieved incident tickets do not contain any documentation about an OOM (out\u2011of\u2011memory) eviction issue on the **session\u2011cache\u2011v2** Redis cluster, nor do they describe a specific fix that was applied for such a problem. None of the listed tickets (INC\u2011000599, INC\u2011000032, INC\u2011000104, INC\u2011000059, INC\u2011000656) mention OOM eviction or the session\u2011cache\u2011v2 service, so a fix cannot be reported from the available data.\n\n**Referenced Ticket IDs:**",
+    "retrieved_ticket_ids": [
+      "INC-000599",
+      "INC-000032",
+      "INC-000104",
+      "INC-000059",
+      "INC-000656"
+    ],
+    "cited_ticket_ids": [],
+    "hit_at_5": 0.0,
+    "recall_at_5": 0.0,
+    "mrr": 0.0,
+    "citation_precision": 1.0,
+    "answer_correctness": 1.0,
+    "failure_type": "none",
+    "judge_reasoning": "The assistant correctly recognized that none of the retrieved tickets mention the Redis OOM eviction issue and abstained without fabricating a fix."
+  }
+]
